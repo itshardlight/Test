@@ -6,3 +6,10 @@ function add(){
 }function sub(){
      return a+b;
 }
+
+
+
+
+function mul(){
+    
+}
