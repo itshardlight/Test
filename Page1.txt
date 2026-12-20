@@ -1,15 +1,3 @@
-Hello 
-Testunish
-Testswoyam 
-function add(){
-     return a+b;
-}function sub(){
-     return a+b;
-}
-
-
-
-
-function mul(){
+function 1(){
     
 }
