@@ -1,6 +1,8 @@
 Hello 
-<<<<<<< HEAD
 Testunish
-=======
 Testswoyam 
->>>>>>> feature-login
+function add(){
+     return a+b;
+}function sub(){
+     return a+b;
+}
